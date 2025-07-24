@@ -22,4 +22,11 @@ require('lazy').setup {
   require 'plugins.lsp',
   require 'plugins.autocompletion',
   require 'plugins.autoformatting',
+  require 'plugins.gitsigns',
+  require 'plugins.alpha',
+  require 'plugins.ident-blankline',
+  require 'plugins.misc',
+  require 'plugins.conjure',
+  require 'plugins.debug',
+  require 'plugins.aerial',
 }
