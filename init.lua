@@ -29,4 +29,7 @@ require('lazy').setup {
   require 'plugins.conjure',
   require 'plugins.debug',
   require 'plugins.aerial',
+  require 'plugins.copilot',
+  require 'plugins.uv',
+  require 'plugins.goose',
 }

@@ -8,6 +8,9 @@ return {
       -- Uncomment this to get verbose logging to help diagnose internal Conjure issues
       -- This is VERY helpful when reporting an issue with the project
       -- vim.g["conjure#debug"] = true
+      -- Disable auto-connect for normal Clojure nREPL
+      -- Disable auto-connect for Babashka
+      vim.g['conjure#client#clojure#babashka#auto_connect'] = false
     end,
 
     -- Optional cmp-conjure integration
